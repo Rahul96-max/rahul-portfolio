@@ -15,7 +15,7 @@ export default function HomePage() {
             Learning, Deep Learning, and building real-world AI systems.
           </p>
 
-          <div className="flex flex-wrap gap-4">
+          <div className="flex gap-4">
             <a
               href="/resume/Rahuls resume.pdf"
               target="_blank"
